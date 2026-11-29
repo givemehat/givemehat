@@ -199,10 +199,12 @@ My research focuses on **computational robustness, reliability, and uncertainty-
 ## 📺 Technical Walkthroughs & Lectures
 
 <!-- YOUTUBE-LIST:START -->
+
 - [&quot;The heaviest regrets are the words left unsaid.&quot;](https://www.youtube.com/shorts/jYpQ7Op3vK4)
 - [Tried something beyond my comfort zone.](https://www.youtube.com/shorts/8Bsk_GvENls)
 - [Uss din kyu nhi gaye shots](https://www.youtube.com/shorts/QoaWY-MaOpE)
 - [No man left behind](https://www.youtube.com/shorts/b1Yog30rtMk)
+
 <!-- YOUTUBE-LIST:END -->
 
 ---
@@ -219,6 +221,7 @@ My research focuses on **computational robustness, reliability, and uncertainty-
 I am actively preparing for **Google Summer of Code 2027** and **LFX Mentorship**. Below is a snapshot of my readiness and the organizations I'm targeting:
 
 ### Why I'm a Strong GSoC Candidate
+
 - **Proven OSS Contributor:** 10+ merged PRs across CNCF (Meshery, OpenTelemetry), GitLab, Layer5, CircuitVerse, DSPy, LiteLLM, torchquantum — all under signed CLAs.
 - **Multi-Language:** Python, Go, TypeScript/JavaScript, Rust, C++ — can work in any org's stack.
 - **Research + Engineering:** Published author (Zenodo DOI), IBM Quantum Advocate, AI/ML Research Intern at IIT Guwahati. I bridge research and production code.
@@ -227,16 +230,17 @@ I am actively preparing for **Google Summer of Code 2027** and **LFX Mentorship*
 
 ### Target Organizations & Relevant Skills
 
-| Organization | Relevant Skills | My Contributions |
-|---|---|---|
-| **CNCF — Meshery** | Go, React/TypeScript, GraphQL | PR #24520 (CLI name resolution), PR #24472 (UI alignment), PR #24480 (merged) |
-| **CNCF — OpenTelemetry** | Go, Kotlin, AWS Lambda | PR #10384 (merged), PR #1738, 4 approved PRs in Go |
-| **Layer5** | React, UI/UX, Meshery | Merged PR #8494 (responsive layout), Design Pioneer badge |
-| **CircuitVerse** | Vue 3, TypeScript | Active frontend contributor, simulator modules |
-| **GitLab** | Go, CLI | Merged MR !4597 (FSx cache handling) |
-| **DSPy / AI4Bharat** | Python, NLP | PRs to Stanford NLP & IIT Madras IndicLID |
+| Organization             | Relevant Skills               | My Contributions                                                              |
+| ------------------------ | ----------------------------- | ----------------------------------------------------------------------------- |
+| **CNCF — Meshery**       | Go, React/TypeScript, GraphQL | PR #24520 (CLI name resolution), PR #24472 (UI alignment), PR #24480 (merged) |
+| **CNCF — OpenTelemetry** | Go, Kotlin, AWS Lambda        | PR #10384 (merged), PR #1738, 4 approved PRs in Go                            |
+| **Layer5**               | React, UI/UX, Meshery         | Merged PR #8494 (responsive layout), Design Pioneer badge                     |
+| **CircuitVerse**         | Vue 3, TypeScript             | Active frontend contributor, simulator modules                                |
+| **GitLab**               | Go, CLI                       | Merged MR !4597 (FSx cache handling)                                          |
+| **DSPy / AI4Bharat**     | Python, NLP                   | PRs to Stanford NLP & IIT Madras IndicLID                                     |
 
 ### What I Bring to a GSoC Project
+
 - **End-to-end ownership:** From issue triage → design → implementation → tests → CI → review → merge.
 - **Communication:** Regular contributor to CNCF community meetings, meeting minutes, and documentation.
 - **Mentorship-ready:** I document my work (READMEs, audit trails, decision logs) and write reproducible code.
