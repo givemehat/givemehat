@@ -214,8 +214,40 @@ My research focuses on **computational robustness, reliability, and uncertainty-
 
 ---
 
-## 🏁 Recent Achievement (Nov 2026)
+## 🎯 GSoC 2027 — Readiness & Target Organizations
 
+I am actively preparing for **Google Summer of Code 2027** and **LFX Mentorship**. Below is a snapshot of my readiness and the organizations I'm targeting:
+
+### Why I'm a Strong GSoC Candidate
+- **Proven OSS Contributor:** 10+ merged PRs across CNCF (Meshery, OpenTelemetry), GitLab, Layer5, CircuitVerse, DSPy, LiteLLM, torchquantum — all under signed CLAs.
+- **Multi-Language:** Python, Go, TypeScript/JavaScript, Rust, C++ — can work in any org's stack.
+- **Research + Engineering:** Published author (Zenodo DOI), IBM Quantum Advocate, AI/ML Research Intern at IIT Guwahati. I bridge research and production code.
+- **Disciplined Workflow:** Every contribution follows test-first, review-ready, DCO-signed commits. I run automated CI (Playwright, Cypress, ESLint, Go tests) before every PR.
+- **Quantitative & AI Depth:** WorldQuant BRAIN Silver Quant (10+ submitted alphas), battery prognostics (ONNX edge deployment), QML noise benchmarking.
+
+### Target Organizations & Relevant Skills
+
+| Organization | Relevant Skills | My Contributions |
+|---|---|---|
+| **CNCF — Meshery** | Go, React/TypeScript, GraphQL | PR #24520 (CLI name resolution), PR #24472 (UI alignment), PR #24480 (merged) |
+| **CNCF — OpenTelemetry** | Go, Kotlin, AWS Lambda | PR #10384 (merged), PR #1738, 4 approved PRs in Go |
+| **Layer5** | React, UI/UX, Meshery | Merged PR #8494 (responsive layout), Design Pioneer badge |
+| **CircuitVerse** | Vue 3, TypeScript | Active frontend contributor, simulator modules |
+| **GitLab** | Go, CLI | Merged MR !4597 (FSx cache handling) |
+| **DSPy / AI4Bharat** | Python, NLP | PRs to Stanford NLP & IIT Madras IndicLID |
+
+### What I Bring to a GSoC Project
+- **End-to-end ownership:** From issue triage → design → implementation → tests → CI → review → merge.
+- **Communication:** Regular contributor to CNCF community meetings, meeting minutes, and documentation.
+- **Mentorship-ready:** I document my work (READMEs, audit trails, decision logs) and write reproducible code.
+
+> 📬 **Interested in mentoring me?** Reach out at [rajnisihsingh@gmail.com](mailto:rajnisihsingh@gmail.com) or [LinkedIn](https://linkedin.com/in/rajnishsingh-a9a61022a). I'm available for GSoC 2027 and LFX Mentorship.
+
+---
+
+## 🏁 Recent Achievements (Nov 2026)
+
+- **WorldQuant BRAIN — Alpha Submitted & Active** — Designed and submitted a multi-signal quantitative alpha (`rank(-ts_delta(close,5)) + rank((high+low+close)/close) + rank(volume/ts_mean(volume,20))`) achieving **Sharpe 1.95**, **Fitness 1.16**, **Drawdown 5.76%**, **Margin 7.05 bps** — all submission thresholds passed. Alpha ID `pwW6pYao`, Status: **ACTIVE** (Out-of-Sample). Grade: AVERAGE.
 - **esg-ml-risk** — cleaned up the ML research pipeline prototype: fixed PyTorch/BLAS segfault, made runs deterministic (`n_jobs=1`, seeded), corrected README/deck claims (simulated panels, proxy text channels, honest numbers).
 - **PR:** [givemehat/esg-ml-risk#4](https://github.com/givemehat/esg-ml-risk/pull/4) — _"Prototype scope: remove vague claims, dedupe docs, fix pipeline bugs"_ — **merged into `main`** ✅
 - Full audit trail: [github.com/givemehat/esg-ml-risk](https://github.com/givemehat/esg-ml-risk)
