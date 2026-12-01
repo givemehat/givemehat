@@ -28,8 +28,19 @@
   <a href="https://github.com/BerriAI/litellm/pull/52268"><img src="https://img.shields.io/badge/LiteLLM-Core%20Contributor-8A2BE2?style=flat&logo=github&logoColor=white" alt="LiteLLM Contributor" /></a>
   <img src="https://img.shields.io/badge/JetBrains-Student%20Pack%20Verified-000000?style=flat&logo=jetbrains&logoColor=white" alt="JetBrains Verified" />
   <a href="https://doi.org/10.5281/zenodo.24183694"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24183694-02428A?style=flat&logo=zenodo&logoColor=white" alt="Zenodo Publication" /></a>
-  <img src="https://img.shields.io/badge/Open%20to-GSoC%20%7C%20LFX%20Mentorship-brightgreen?style=flat" alt="Open to Opportunities" />
+  <img src="https://img.shields.io/badge/Open%20to-Freelance%20%7C%20Contracts%20%7C%20GSoC%202027-brightgreen?style=flat" alt="Open to Opportunities" />
 </p>
+
+---
+
+## 💼 Available for Freelance & Contract Engineering
+
+> **Open for Paid Remote Contracts, AI Agent Builds & Full-Stack Sprints**
+>
+> - **Core Stack:** Python (`FastAPI`, `Pydantic AI`, LLM Agents, RAG), TypeScript / React / Next.js, Go / Cloud-Native.
+> - **Verified Track Record:** Merged PRs in [`OpenBB`](https://github.com/openbq-org/OpenBB/pull/7842), [`OpenTelemetry`](https://github.com/open-telemetry/opentelemetry-go-contrib/pull/10384), [`CNCF Meshery`](https://github.com/meshery/meshery/pull/24480), [`Layer5`](https://github.com/layer5io/layer5/pull/8494), `GitLab CLI`, and 20+ full-stack TypeScript PRs in `trustpay-escrow` | Active PRs in [`pydantic-ai`](https://github.com/pydantic/pydantic-ai/pull/15035), [`DSPy`](https://github.com/stanfordnlp/dspy/pull/10924), and [`LiteLLM`](https://github.com/BerriAI/litellm/pull/52268) | Kaggle Top 2.1% (#70 Worldwide).
+> - **Engagement & Terms:** Hourly (**$30–$45/hr**) or fixed-scope sprints (**$500–$1,500**) with written SoW, NDA/IP assignment, and milestone-based invoicing (Wise / Stripe / international wire).
+> - **Direct Contact:** 📧 [rajnisihsingh@gmail.com](mailto:rajnisihsingh@gmail.com) • 🔗 [LinkedIn](https://linkedin.com/in/rajnish-singh-a9a61022a)
 
 ---
 
