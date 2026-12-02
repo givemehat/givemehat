@@ -65,7 +65,7 @@ My research focuses on **computational robustness, reliability, and uncertainty-
 >   - **[PR #24472](https://github.com/meshery/meshery/pull/24472) (In Review - UI/UX):** Responsive catalog design card footer layout alignment (All E2E Playwright, Cypress, and ESLint checks passing).
 > - **Cloud Native & Service Mesh Management ([layer5io/layer5](https://github.com/layer5io/layer5)):** Merged upstream contribution ([#8494](https://github.com/layer5io/layer5/pull/8494)) resolving responsive viewport layout, modal framing, and accessibility on small form-factors; official contributor profile on [Layer5 Cloud](https://cloud.layer5.io/user/fc0a9c0a-fd2d-49ba-ab30-76591a6f8ea0).
 > - **Cloud Native Infrastructure ([open-telemetry](https://github.com/open-telemetry)):** Merged upstream contribution ([#10384](https://github.com/open-telemetry/opentelemetry-go-contrib/pull/10384)) across AWS Lambda & Elastic Beanstalk detector architecture in `opentelemetry-go-contrib`, along with [PR #1738](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1738) in `opentelemetry-kotlin` and 4 maintainer-approved pull requests in `opentelemetry-go` under signed Linux Foundation Individual Contributor License Agreement (EasyCLA).
-> - **GitLab CLI Ecosystem ([gitlab-org/cli](https://gitlab.com/gitlab-org/cli/-/merge_requests/4597)):** Merged upstream contribution ([!4597](https://gitlab.com/gitlab-org/cli/-/merge_requests/4597)) fixing Amazon FSx permission-denied cache directory handling.
+> - **GitLab Ecosystem ([gitlab-org/gitlab](https://gitlab.com/gitlab-org/gitlab) & [terraform-provider-gitlab](https://gitlab.com/gitlab-org/terraform-provider-gitlab)):** Community contributor across Vue/Jest frontend components, Go Terraform provider bug fixes, and CLI tooling.
 > - **Quantitative Modeling & Financial Engineering ([WorldQuant BRAIN](https://platform.worldquantbrain.com)):** Silver Level Quantitative Researcher (`RS59994`) with 10 verified out-of-sample mathematical alphas (`stage: OS`, `status: ACTIVE`) in institutional production simulation.
 > - **Educational EDA & Digital Logic ([CircuitVerse/cv-frontend-vue](https://github.com/CircuitVerse/cv-frontend-vue)):** Active frontend contributor across Vue 3, TypeScript simulator modules, and testbench validation workflows.
 > - **Quantum Systems & Academic Lab ([mit-han-lab/torchquantum](https://github.com/mit-han-lab/torchquantum/pull/337)):** Resolved Qiskit SDK compatibility verification for Prof. Song Han's lab at MIT EECS.
@@ -221,50 +221,7 @@ My research focuses on **computational robustness, reliability, and uncertainty-
 ---
 
 <p align="center">
-  <b>🚀 Open to:</b> Remote Web3/AI Engineering Contracts • GSoC / LFX Mentorship Opportunities • Applied AI/ML Research Collaborations<br/>
-  <sub>Reach out via <a href="mailto:rajnisihsingh@gmail.com">Email</a> or <a href="https://linkedin.com/in/rajnishsingh-a9a61022a">LinkedIn</a>. Committed to disciplined engineering, 100% test coverage, and computational robustness.</sub>
+  <sub>Open to applied AI/ML research collaborations and open-source systems engineering • <a href="mailto:rajnisihsingh@gmail.com">Email</a> • <a href="https://linkedin.com/in/rajnish-singh-a9a61022a">LinkedIn</a></sub>
 </p>
-
----
-
-## 🎯 GSoC 2027 — Readiness & Target Organizations
-
-I am actively preparing for **Google Summer of Code 2027** and **LFX Mentorship**. Below is a snapshot of my readiness and the organizations I'm targeting:
-
-### Why I'm a Strong GSoC Candidate
-
-- **Proven OSS Contributor:** 10+ merged PRs across CNCF (Meshery, OpenTelemetry), GitLab, Layer5, CircuitVerse, DSPy, LiteLLM, torchquantum — all under signed CLAs.
-- **Multi-Language:** Python, Go, TypeScript/JavaScript, Rust, C++ — can work in any org's stack.
-- **Research + Engineering:** Published author (Zenodo DOI), IBM Quantum Advocate, AI/ML Research Intern at IIT Guwahati. I bridge research and production code.
-- **Disciplined Workflow:** Every contribution follows test-first, review-ready, DCO-signed commits. I run automated CI (Playwright, Cypress, ESLint, Go tests) before every PR.
-- **Quantitative & AI Depth:** WorldQuant BRAIN Silver Quant (10+ submitted alphas), battery prognostics (ONNX edge deployment), QML noise benchmarking.
-
-### Target Organizations & Relevant Skills
-
-| Organization             | Relevant Skills               | My Contributions                                                              |
-| ------------------------ | ----------------------------- | ----------------------------------------------------------------------------- |
-| **CNCF — Meshery**       | Go, React/TypeScript, GraphQL | PR #24520 (CLI name resolution), PR #24472 (UI alignment), PR #24480 (merged) |
-| **CNCF — OpenTelemetry** | Go, Kotlin, AWS Lambda        | PR #10384 (merged), PR #1738, 4 approved PRs in Go                            |
-| **Layer5**               | React, UI/UX, Meshery         | Merged PR #8494 (responsive layout), Design Pioneer badge                     |
-| **CircuitVerse**         | Vue 3, TypeScript             | Active frontend contributor, simulator modules                                |
-| **GitLab**               | Go, CLI                       | Merged MR !4597 (FSx cache handling)                                          |
-| **DSPy / AI4Bharat**     | Python, NLP                   | PRs to Stanford NLP & IIT Madras IndicLID                                     |
-
-### What I Bring to a GSoC Project
-
-- **End-to-end ownership:** From issue triage → design → implementation → tests → CI → review → merge.
-- **Communication:** Regular contributor to CNCF community meetings, meeting minutes, and documentation.
-- **Mentorship-ready:** I document my work (READMEs, audit trails, decision logs) and write reproducible code.
-
-> 📬 **Interested in mentoring me?** Reach out at [rajnisihsingh@gmail.com](mailto:rajnisihsingh@gmail.com) or [LinkedIn](https://linkedin.com/in/rajnishsingh-a9a61022a). I'm available for GSoC 2027 and LFX Mentorship.
-
----
-
-## 🏁 Recent Achievements (Nov 2026)
-
-- **WorldQuant BRAIN — Alpha Submitted & Active** — Designed and submitted a multi-signal quantitative alpha (`rank(-ts_delta(close,5)) + rank((high+low+close)/close) + rank(volume/ts_mean(volume,20))`) achieving **Sharpe 1.95**, **Fitness 1.16**, **Drawdown 5.76%**, **Margin 7.05 bps** — all submission thresholds passed. Alpha ID `pwW6pYao`, Status: **ACTIVE** (Out-of-Sample). Grade: AVERAGE.
-- **esg-ml-risk** — cleaned up the ML research pipeline prototype: fixed PyTorch/BLAS segfault, made runs deterministic (`n_jobs=1`, seeded), corrected README/deck claims (simulated panels, proxy text channels, honest numbers).
-- **PR:** [givemehat/esg-ml-risk#4](https://github.com/givemehat/esg-ml-risk/pull/4) — _"Prototype scope: remove vague claims, dedupe docs, fix pipeline bugs"_ — **merged into `main`** ✅
-- Full audit trail: [github.com/givemehat/esg-ml-risk](https://github.com/givemehat/esg-ml-risk)
 
 [![committers.top badge](https://user-badge.committers.top/india/givemehat.svg)](https://committers.top/india/givemehat)
