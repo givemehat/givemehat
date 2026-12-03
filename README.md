@@ -71,11 +71,11 @@
 
 ## 🔬 Research & Selected Projects (2×2 Grid)
 
-| | **Quantitative & Edge AI** | **Post-Quantum & Compliance** |
-|---|---|---|
-| **Quantitative Finance & Risk** | **Post-Quantum Cryptography & CBOM** |
-| **QDMS** (<a href="https://github.com/givemehat/qdms-quantum-market-simulator">⚛️ Quantum Market Risk Simulator</a>) <br>*Lindblad Master Equation • 3.4× VaR acceleration • QuTiP, FastAPI, React* | **INDRAMESH** (<a href="https://github.com/givemehat/INDRAMESH">🛡️ Cryptographic Discovery & Risk</a>) <br>*Mosca's theorem • CBOM generation • PyTest validated* |
-| **NIFTY Volatility & Options Engine** (<a href="https://github.com/givemehat/nifty-volatility-options-engine">⚡</a>) <br>*HAR/LightGBM • Diebold-Mariano tests • DuckDB OLAP options screener* | **Quantum Classifier Noise Resilience** (<a href="https://github.com/givemehat/Noise_Resilience_Quantum_Classifiers">⚛️</a>) <br>*QSVC vs VQC • NISQ noise benchmarking • Qiskit 1.x* |
+|                                                                                                                                                                                                     | **Quantitative & Edge AI**                                                                                                                                                            | **Post-Quantum & Compliance** |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------- |
+| **Quantitative Finance & Risk**                                                                                                                                                                     | **Post-Quantum Cryptography & CBOM**                                                                                                                                                  |
+| **QDMS** (<a href="https://github.com/givemehat/qdms-quantum-market-simulator">⚛️ Quantum Market Risk Simulator</a>) <br>_Lindblad Master Equation • 3.4× VaR acceleration • QuTiP, FastAPI, React_ | **INDRAMESH** (<a href="https://github.com/givemehat/INDRAMESH">🛡️ Cryptographic Discovery & Risk</a>) <br>_Mosca's theorem • CBOM generation • PyTest validated_                     |
+| **NIFTY Volatility & Options Engine** (<a href="https://github.com/givemehat/nifty-volatility-options-engine">⚡</a>) <br>_HAR/LightGBM • Diebold-Mariano tests • DuckDB OLAP options screener_     | **Quantum Classifier Noise Resilience** (<a href="https://github.com/givemehat/Noise_Resilience_Quantum_Classifiers">⚛️</a>) <br>_QSVC vs VQC • NISQ noise benchmarking • Qiskit 1.x_ |
 
 ---
 
