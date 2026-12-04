@@ -113,4 +113,8 @@
 ## Technical walkthroughs
 
 <!-- YOUTUBE-LIST:START -->
+- [InteractUp Website Reimagination | National Youth Empowerment Platform Demo &lpar;Team givemehat&rpar;](https://www.youtube.com/watch?v=mmT0Y1MTHiY)
+- [&quot;The heaviest regrets are the words left unsaid.&quot;](https://www.youtube.com/shorts/jYpQ7Op3vK4)
+- [Tried something beyond my comfort zone.](https://www.youtube.com/shorts/8Bsk_GvENls)
+- [Uss din kyu nhi gaye shots](https://www.youtube.com/shorts/QoaWY-MaOpE)
 <!-- YOUTUBE-LIST:END -->
