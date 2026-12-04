@@ -102,4 +102,15 @@
 <p align="center">
   <sub>Open to applied AI/ML research internships, GSoC / LFX Mentorship, and open-source systems engineering • <a href="mailto:rajnisihsingh@gmail.com">Email</a> • <a href="https://linkedin.com/in/rajnish-singh-a9a61022a">LinkedIn</a></sub>
 </p>
-</div>
+
+---
+
+## Recent writing
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+## Technical walkthroughs
+
+<!-- YOUTUBE-LIST:START -->
+<!-- YOUTUBE-LIST:END -->
