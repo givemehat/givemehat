@@ -9,11 +9,11 @@ B.Tech Computer Science & Engineering, Gautam Buddha University (2024–2028)
 
 ### Experience & Recognition
 
-- **AI/ML Research Intern** · *Technology Innovation Hub (TIH), IIT Guwahati* (`Jun 2026 – Dec 2026`)  
+- **AI/ML Research Intern** · _Technology Innovation Hub (TIH), IIT Guwahati_ (`Jun 2026 – Dec 2026`)  
   Built PyTorch training pipelines with custom augmentations (26% faster epochs, +4.2% validation accuracy) and an ONNX FP16 temporal convolutional network (TCN) for AUV battery SOH/RUL prediction (0.38 ms inference, 214 kB) under strict cell-disjoint splits.
-- **IBM Qiskit Advocate** · *IBM Quantum* (`Mar 2026 – Present`)  
+- **IBM Qiskit Advocate** · _IBM Quantum_ (`Mar 2026 – Present`)  
   Benchmarked parameterized quantum circuits (VQC) and quantum kernel SVMs (QSVC) against classical baselines under NISQ depolarizing, thermal relaxation, and readout noise channels using Qiskit Primitives.
-- **Quantitative Research & Competitions** · *WorldQuant BRAIN & Kaggle*  
+- **Quantitative Research & Competitions** · _WorldQuant BRAIN & Kaggle_  
   Gold-level quantitative researcher at WorldQuant BRAIN. On [Kaggle](https://www.kaggle.com/sirrajnish), ranked 989 / 7,142 (Top 14%) in Google's Gemma 4 Developer Agent Competition and 254 / 1,070 in Predicting Soil Grain Size Distributions.
 
 ---
@@ -29,20 +29,20 @@ B.Tech Computer Science & Engineering, Gautam Buddha University (2024–2028)
 
 ### Selected Projects
 
-| Quantitative Finance & Quantum Systems | Security, Edge AI & Systems |
-| --- | --- |
-| **[Quantum Dissipative Market Simulator (QDMS)](https://github.com/givemehat/qdms-quantum-market-simulator)**<br/>Models liquidity cascades via the Lindblad Master Equation in QuTiP with a FastAPI + React 19 dashboard (3.4x faster VaR convergence than Monte Carlo). | **[INDRAMESH](https://github.com/givemehat/INDRAMESH)**<br/>Post-quantum cryptographic risk scanner evaluating migration urgency via Mosca's Theorem against NIST FIPS 203/204 and emitting CycloneDX CBOMs (SIH Rank 1/80). |
-| **[NIFTY Volatility & Options Engine](https://givemehat.github.io/nifty-volatility-options-engine/)**<br/>Benchmarks HAR, Sector-HAR, PCA, and LightGBM over 3+ years of 5-min tick data with Diebold-Mariano tests and a DuckDB screener (<15 ms). | **[Multi-Sensor Neural Docking](https://github.com/givemehat/efficient-neural-docking)**<br/>INT8 quantized multi-sensor fusion and TinyML neural docking pipeline for resource-constrained aerial platforms ([Zenodo DOI](https://doi.org/10.5281/zenodo.24183694)). |
-| **[Quantum Classifier Noise Resilience](https://github.com/givemehat/Noise_Resilience_Quantum_Classifiers)**<br/>Controlled empirical study comparing VQC and QSVC under depolarizing, thermal relaxation, and readout noise channels in Qiskit 2.x. | **[HyPQ-Mess](https://github.com/givemehat/quantum-project-1)**<br/>Hybrid post-quantum authenticated messaging protocol combining X25519, NIST ML-KEM-768 (Kyber), and AES-256-GCM. |
+| Quantitative Finance & Quantum Systems                                                                                                                                                                                                                                    | Security, Edge AI & Systems                                                                                                                                                                                                                                           |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **[Quantum Dissipative Market Simulator (QDMS)](https://github.com/givemehat/qdms-quantum-market-simulator)**<br/>Models liquidity cascades via the Lindblad Master Equation in QuTiP with a FastAPI + React 19 dashboard (3.4x faster VaR convergence than Monte Carlo). | **[INDRAMESH](https://github.com/givemehat/INDRAMESH)**<br/>Post-quantum cryptographic risk scanner evaluating migration urgency via Mosca's Theorem against NIST FIPS 203/204 and emitting CycloneDX CBOMs (SIH Rank 1/80).                                          |
+| **[NIFTY Volatility & Options Engine](https://givemehat.github.io/nifty-volatility-options-engine/)**<br/>Benchmarks HAR, Sector-HAR, PCA, and LightGBM over 3+ years of 5-min tick data with Diebold-Mariano tests and a DuckDB screener (<15 ms).                       | **[Multi-Sensor Neural Docking](https://github.com/givemehat/efficient-neural-docking)**<br/>INT8 quantized multi-sensor fusion and TinyML neural docking pipeline for resource-constrained aerial platforms ([Zenodo DOI](https://doi.org/10.5281/zenodo.24183694)). |
+| **[Quantum Classifier Noise Resilience](https://github.com/givemehat/Noise_Resilience_Quantum_Classifiers)**<br/>Controlled empirical study comparing VQC and QSVC under depolarizing, thermal relaxation, and readout noise channels in Qiskit 2.x.                      | **[HyPQ-Mess](https://github.com/givemehat/quantum-project-1)**<br/>Hybrid post-quantum authenticated messaging protocol combining X25519, NIST ML-KEM-768 (Kyber), and AES-256-GCM.                                                                                  |
 
 ---
 
 ### Publications & Preprints
 
-- **Efficient Multi-Sensor Neural Docking for Resource-Constrained Autonomous Systems: An Empirical Study on Aerial Platforms** — Rajnish Singh, Himanshu Patel · *Zenodo Open Research, Nov 2026* · [DOI: 10.5281/zenodo.24183694](https://doi.org/10.5281/zenodo.24183694)
-- **A Comparative Analysis of Variational and Kernel Quantum Classifiers Under Depolarizing Gate Stress in IBM Qiskit 2.5.2** — Rajnish Singh, Dr. Rakesh Kumar (GBU) · *Submitted to a peer-reviewed journal (minor revision received)*
-- **Uncertainty-Aware Battery Health Prognostics for Autonomous Underwater Vehicles** — Rajnish Singh, Dr. Rakesh Kumar (GBU) · *Manuscript in preparation*
-- **Safe Reinforcement Learning for Autonomous Aerial Navigation** — Rajnish Singh (mentored by Dr. Navneet Garg, NIT Delhi) · *Ongoing research*
+- **Efficient Multi-Sensor Neural Docking for Resource-Constrained Autonomous Systems: An Empirical Study on Aerial Platforms** — Rajnish Singh, Himanshu Patel · _Zenodo Open Research, Nov 2026_ · [DOI: 10.5281/zenodo.24183694](https://doi.org/10.5281/zenodo.24183694)
+- **A Comparative Analysis of Variational and Kernel Quantum Classifiers Under Depolarizing Gate Stress in IBM Qiskit 2.5.2** — Rajnish Singh, Dr. Rakesh Kumar (GBU) · _Submitted to a peer-reviewed journal (minor revision received)_
+- **Uncertainty-Aware Battery Health Prognostics for Autonomous Underwater Vehicles** — Rajnish Singh, Dr. Rakesh Kumar (GBU) · _Manuscript in preparation_
+- **Safe Reinforcement Learning for Autonomous Aerial Navigation** — Rajnish Singh (mentored by Dr. Navneet Garg, NIT Delhi) · _Ongoing research_
 
 ---
 
