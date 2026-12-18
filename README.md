@@ -20,9 +20,10 @@ B.Tech Computer Science & Engineering, Gautam Buddha University (2024–2028)
 
 ### Verified Open-Source Contributions
 
+- **IBM Qiskit (`Qiskit/qiskit-ibm-runtime`):** Merged typing cleanup ([#3610](https://github.com/Qiskit/qiskit-ibm-runtime/pull/3610)), plus reported and opened fix ([#3622](https://github.com/Qiskit/qiskit-ibm-runtime/issues/3622), [#3623](https://github.com/Qiskit/qiskit-ibm-runtime/pull/3623)) for `BlockBasePadder._get_node_duration` `AttributeError` on missing target properties.
 - **CNCF OpenTelemetry:** 9 merged PRs across `opentelemetry-go` and `opentelemetry-go-contrib` covering OTLP exporters, SDK metrics, AWS resource detectors (Lambda, Elastic Beanstalk), and X-Ray config.
 - **CNCF Meshery & Layer5:** Merged PRs in `meshery/meshery` ([#24638](https://github.com/meshery/meshery/pull/24638), [#24480](https://github.com/meshery/meshery/pull/24480)) and `layer5io/layer5` ([#8494](https://github.com/layer5io/layer5/pull/8494)); [Layer5 Design Pioneer](https://cloud.layer5.io/user/fc0a9c0a-fd2d-49ba-ab30-76591a6f8ea0?tab=badges) badge.
-- **GitLab Ecosystem:** [GitLab Level 2 Contributor](https://contributors.gitlab.com/users/44878715) (560 pts), including merged MR `!4597` in `gitlab-org/cli` and contributions to `gitlab-org/gitlab`.
+- **GitLab Ecosystem:** [GitLab Level 2 Contributor](https://contributors.gitlab.com/users/44878715) (560 pts), with active contributions across `gitlab-org/gitlab`, `gitlab-org/terraform-provider-gitlab`, and `gitlab-org/quality/triage-ops`.
 - **OpenBB & Stellar:** Merged FastAPI validation fix ([#7842](https://github.com/OpenBB-finance/OpenBB/pull/7842)) in `OpenBB-finance/OpenBB`; 19 merged PRs in Stellar Wave 11 (`TrustPay Escrow`, Soroban).
 
 ---
