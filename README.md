@@ -1,4 +1,4 @@
-# Rajnish Singh
+# RAJNISH SINGH Rajput
 
 **Undergraduate Researcher in Applied ML, Quantum Systems & Cloud-Native Infrastructure**  
 B.Tech Computer Science & Engineering, Gautam Buddha University (2024–2028)
